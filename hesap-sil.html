@@ -3,28 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hesap Silme · Galerici Tycoon</title>
-<meta name="description" content="Galerici Tycoon hesabını ve tüm verilerini silme.">
+<title>Hesap Silme · Galerici Simülasyonu - Al Sat</title>
+<meta name="description" content="Galerici Simülasyonu - Al Sat hesabını ve tüm verilerini silme.">
 <meta name="theme-color" content="#0b1220">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="index.html"><img src="icon.png" alt="">Galerici Tycoon</a>
+  <a class="brand" href="index.html"><img src="icon.png" alt="">Galerici Simülasyonu - Al Sat</a>
   <a class="l" href="gizlilik.html">Gizlilik</a>
   <a class="l opt" href="kvkk.html">KVKK</a>
   <a class="l on" href="hesap-sil.html">Hesap silme</a>
 </div></nav>
 
 <main class="doc">
-  <h2>Galerici Tycoon hesabını sil</h2>
-  <p class="meta">Uygulama: Galerici Tycoon · Geliştirici: <span id="dev"></span></p>
+  <h2>Galerici Simülasyonu - Al Sat hesabını sil</h2>
+  <p class="meta">Uygulama: Galerici Simülasyonu - Al Sat · Geliştirici: <span id="dev"></span></p>
   <p>Hesabını ve hesabına bağlı tüm verileri istediğin zaman silebilirsin. Aşağıdaki yollardan birini kullan.</p>
 
   <h3>1. Oyunun içinden (en kolay)</h3>
   <div class="steps" style="margin:0">
-    <div class="card"><div>Galerici Tycoon'u aç ve hesabına giriş yap.</div></div>
+    <div class="card"><div>Galerici Simülasyonu - Al Sat uygulamasını aç ve hesabına giriş yap.</div></div>
     <div class="card"><div>Alttaki menüden <b>👤 Profil</b> sekmesine git.</div></div>
     <div class="card"><div>Sayfanın en altındaki <b>❌ Hesabımı sil</b> düğmesine dokun ve onayla.</div></div>
   </div>
@@ -44,7 +44,7 @@
     </div>
     <div id="step-confirm" class="hidden">
       <p style="margin-top:0">Giriş yapılan hesap: <b id="who"></b></p>
-      <p>Silinecekler: giriş bilgilerin, profilin (ad, soyad, doğum tarihi, galeri adı, fotoğraf), sıralama kaydın ve buluttaki oyun kaydın.</p>
+      <p>Silinecekler: giriş bilgilerin, profilin (ad, soyad, galeri adı, fotoğraf), sıralama kaydın ve hesabındaki para ve satın alma kayıtların.</p>
       <label class="chk"><input type="checkbox" id="sure"><span>Hesabımın ve tüm verilerimin <b>kalıcı olarak</b> silineceğini ve bunun geri alınamayacağını anlıyorum.</span></label>
       <button class="btn bad" id="btn-del" disabled>Hesabımı kalıcı olarak sil</button>
       <button class="btn" id="btn-cancel">Vazgeç</button>
@@ -61,16 +61,18 @@
 
   <h3>Hangi veriler silinir, hangileri saklanır?</h3>
   <ul>
-    <li><b>Hemen silinir:</b> hesap ve giriş bilgileri (e-posta, kullanıcı kimliği), profil (ad, soyad, doğum tarihi, galeri adı, profil fotoğrafı), sıralama kaydı, buluttaki oyun ilerlemesi, KVKK onay kaydı.</li>
+    <li><b>Hemen silinir:</b> hesap ve giriş bilgileri (e-posta, kullanıcı kimliği), profil (ad, soyad, galeri adı, profil fotoğrafı), sıralama kaydı, hesaptaki para ve satın alma kayıtları, buluttaki oyun ilerlemesi, KVKK onay kaydı.</li>
     <li><b>En geç 30 gün içinde silinir:</b> altyapı sağlayıcımız Google Firebase'in sistemlerindeki teknik yedek kopyalar.</li>
     <li><b>Saklanabilir:</b> yalnızca yasal bir yükümlülük gerektiriyorsa, mevzuattaki süre boyunca güvenlik kayıtları (IP adresi gibi). Bunların dışında hiçbir veri saklanmaz.</li>
+    <li><b>Aktif VIP aboneliğin varsa</b> hesabı silmek aboneliği iptal etmez. Ücret alınmaması için aboneliği App Store hesap ayarlarından veya Google Play → Ödemeler ve abonelikler bölümünden iptal et.</li>
+    <li>Satın alma kayıtları, yasal yükümlülükler (ör. iade ve itirazlar) gerektirdiği ölçüde ödeme altyapısında saklanabilir.</li>
     <li>Diğer oyuncuların cihazında önbelleğe alınmış sıralama listesinde adın en fazla 10 dakika daha görünebilir.</li>
   </ul>
   <p>Ayrıntılar için <a href="gizlilik.html">Gizlilik Politikası</a> ve <a href="kvkk.html">KVKK Aydınlatma Metni</a>'ne bakabilirsin.</p>
 </main>
 
 <footer><div class="wrap">
-  <div class="links"><a href="index.html">Ana sayfa</a><a href="gizlilik.html">Gizlilik Politikası</a><a href="kvkk.html">KVKK Aydınlatma Metni</a><a id="mail" href="#">İletişim</a></div>
+  <div class="links"><a href="index.html">Ana sayfa</a><a href="gizlilik.html">Gizlilik Politikası</a><a href="kvkk.html">KVKK Aydınlatma Metni</a><a href="kosullar.html">Kullanım Koşulları</a><a id="mail" href="#">İletişim</a></div>
   <p class="disc">© <span id="y"></span> <span id="vs"></span></p>
 </div></footer>
 
@@ -80,7 +82,7 @@
 <script type="module">
 const VS=window.LEGAL_VS||{},$=id=>document.getElementById(id);
 $('dev').textContent=VS.ad;$('req').textContent=VS.eposta;
-if(VS.eposta&&VS.eposta[0]!=='[')$('req').href='mailto:'+VS.eposta+'?subject='+encodeURIComponent('Hesap silme talebi - Galerici Tycoon');
+if(VS.eposta&&VS.eposta[0]!=='[')$('req').href='mailto:'+VS.eposta+'?subject='+encodeURIComponent('Hesap silme talebi - Galerici Simülasyonu - Al Sat');
 const msg=(t,ok)=>{$('msg').textContent=t;$('msg').className='msg '+(ok?'ok':'err')};
 const ERR={'auth/invalid-credential':'E-posta veya şifre hatalı.','auth/wrong-password':'E-posta veya şifre hatalı.','auth/user-not-found':'Bu e-posta ile kayıt bulunamadı.','auth/too-many-requests':'Çok fazla deneme yaptın, biraz sonra tekrar dene.','auth/network-request-failed':'İnternet bağlantısı yok.','auth/unauthorized-domain':'Bu site Firebase\'de yetkili alan olarak eklenmemiş.','auth/popup-blocked':'Açılır pencere engellendi, tarayıcı ayarlarından izin ver.'};
 const fe=x=>{const c=String(x&&(x.code||x.message)||'');return /cancel|popup-closed/.test(c)?'':ERR[c]||'Bir hata oluştu ('+c+')'};
